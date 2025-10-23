@@ -1,2 +1,16 @@
-# B2-Basic-Template-Vite-and-ThreeJS
-Template con los archivos fundamentales para levantar un servidor local usando Vite, npm y Three.JS. 
+# B2 Basic Template Vite and ThreeJS.
+
+## Setup
+Download [Node.js](https://nodejs.org/en/download/).
+Run this followed commands:
+
+``` bash
+# Install dependencies (only the first time)
+npm install
+
+# Run the local server at localhost:????
+npm run dev
+
+# Build for production in the dist/ directory
+npm run build
+```
